@@ -1,0 +1,20 @@
+# requirements.txt
+# Türkçe Multimodal Duygusal Analiz Projesi Bağımlılıkları (env_gemini_ile_ai için)
+
+# DL Çekirdeği (CPU)
+torch
+torchvision
+torchaudio
+
+# Hugging Face ve NLP
+transformers
+datasets
+accelerate
+sentence-transformers
+
+# MLOps ve Prototipleme
+dvc[s3]
+streamlit
+notebook
+pandas
+scikit-learn
